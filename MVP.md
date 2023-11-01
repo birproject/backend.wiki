@@ -6,10 +6,10 @@ Key Features:
 
 a. User Authentication:
 
-Service providers can register and manage their accounts.
+Partners can register and manage their accounts.
 b. Service Posting:
 
-Providers can post services with details, categorize them, and specify locations.
+Partners can post services with details, categorize them, and specify locations.
 c. Service Browsing:
 
 Users can view all services.
